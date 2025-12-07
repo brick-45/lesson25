@@ -1,0 +1,105 @@
+body{
+    background-color: #dedede;
+    font-family: Roboto;
+}
+
+header > .container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    color: black;
+    padding: 0px 50px 0px 50px;
+}
+
+
+
+.nav-menu{
+    display: flex;
+    gap: 30px;
+}
+
+.hero > .container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    height: 800px;
+    background-color: #7c7777;
+    color: white;
+    padding: 0px 50px 0px 50px;
+}
+
+.hero-title{
+    font-weight: 600;
+    font-size: 64px;
+}
+
+.hero-text{
+    font-weight: 400;
+    font-size: 24px;
+    font-family: Roboto;
+}
+
+.hero-btn{
+    width: 125px;
+    height: 50px;
+    color: white;
+    background-color: #ff8229;
+    border: none;
+    border-radius: 10px;
+}
+
+.advatages > .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0px 80px 0px;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 0px 50px 0px 50px;
+    background-color: #fff;
+    line-height: 190%;
+    width: 800px;
+    height: 500px;
+}
+
+.card h2{
+    font-size: 36px;
+    font-family: Roboto;
+}
+
+.card ul{
+    list-style: none;
+}
+
+.product-info > .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.window{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #fff;
+    width: 450px;
+    height: 300px;
+    border: solid 2px #7c7777;
+    border-radius: 10px;
+}
+
+
+
+
+.btn-fixed{
+    position: fixed;
+    background-color: #be1bff;
+    color: white;
+}
